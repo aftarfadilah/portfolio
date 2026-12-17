@@ -4,10 +4,6 @@ import { useState } from "react";
 import { ideSections } from "@/data/content";
 
 const BRANCHES = [
-  "feat/unlimited-energy",
-  "release/v2-better-human",
-  "wip/still-debugging",
-  "feat/ctrl-z-real-life",
   "main",
   "feat/hire-aftar",
   "fix/sleep-schedule",
@@ -17,6 +13,10 @@ const BRANCHES = [
   "feat/dark-mode-irl",
   "chore/touch-grass",
   "fix/imposter-syndrome",
+  "feat/unlimited-energy",
+  "release/v2-better-human",
+  "wip/still-debugging",
+  "feat/ctrl-z-real-life",
 ];
 
 interface StatusBarProps {
